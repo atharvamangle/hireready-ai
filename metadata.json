@@ -1,0 +1,6 @@
+{
+  "name": "Hire Ready.Ai",
+  "description": "A modern, premium AI-powered resume parsing and ATS optimization platform using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
